@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Project Scorecard"
+  short_description: "Score AI ideas with market proof."
+  default_prompt: "Use $ai-project-scorecard to evaluate this AI project idea with market evidence, competitor analysis, scoring, and three rebuttal rounds."
